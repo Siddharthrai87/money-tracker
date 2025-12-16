@@ -80,5 +80,5 @@ Open your browser and go to [http://localhost:3000](http://localhost:3000) to se
 Contributions are welcome! Submit a pull request or open an issue for any improvements or bug fixes.
 
 ## Open Source Project
-Author : Sarthak Kumar<br>
+Author : Siddharth Rai<br>
 IDE Used : VS Code
