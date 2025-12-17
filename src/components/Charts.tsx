@@ -11,7 +11,16 @@ import useRes from '@/lib/store'
 
 type Tx = { _id: string; text: string; amount: number; tags?: string; createdAt?: string }
 
-const COLORS = ['#60a5fa', '#34d399', '#f472b6', '#f59e0b', '#a78bfa', '#f87171', '#22d3ee']
+const COLORS = [
+  "#1F77B4",
+  "#FF7F0E",
+  "#D62728",
+  "#17BECF",
+  "#2CA02C",
+  "#BCBD22",
+  "#9467BD",
+  "#8C564B"
+];
 
 function aggregateMonthly(transactions: Tx[]) {
   const byMonth: Record<string, { month: string; income: number; expense: number }> = {}
@@ -76,8 +85,8 @@ function MonthlyTrendsChart() {
               <CartesianGrid vertical={false} strokeDasharray="3 3" />
               <XAxis dataKey="label" tickLine={false} axisLine={false} tickMargin={8} minTickGap={24} />
               <Tooltip content={<ChartTooltipContent className="w-[180px]" nameKey="views" />} />
-              <Bar dataKey="income" fill="#60a5fa" radius={[4, 4, 0, 0]} />
-              <Bar dataKey="expense" fill="#f472b6" radius={[4, 4, 0, 0]} />
+              <Bar dataKey="income" fill="#EF4444" radius={[4, 4, 0, 0]} />
+              <Bar dataKey="expense" fill="#22C55E" radius={[4, 4, 0, 0]} />
             </BarChart>
           </ChartContainer>
         )}
@@ -127,9 +136,6 @@ function CategoryPieChart() {
                   cx="50%"
                   cy="50%"
                   outerRadius={96}
-                  paddingAngle={2}
-                  stroke="rgba(255,255,255,0.15)"
-                  strokeWidth={1}
                   label
                 >
                   {categories.map((entry, index) => (
